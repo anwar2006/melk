@@ -41,7 +41,34 @@ week 4
 - verder werken aan website side pages -Thomas
 - verder werken aan backend -Anwar
 - swichen van taak zodat we allebei kunnen refreshen qua coderen 
+- stand up en stand down wat hebben we gedaan wat moet gedaan worden
 
 week 5
 
--
+- verder werken aan website side pages -Anwar
+- verder werken aan backend -Thomas
+- swichen van taak zodat we allebei kunnen refreshen qua coderen 
+- stand up en stand down wat hebben we gedaan wat moet gedaan worden
+
+Week 6
+
+- Backend en frontend verbinden met elkaar -Anwar & Thomas
+- stand up en stand down wat hebben we gedaan wat moet gedaan worden
+
+Week 7 
+
+- Aplicatie testen en verbeteren waar nodig Anwar & Thomas
+- stand up en stand down wat hebben we gedaan wat moet gedaan worden
+
+Week 8
+
+- Presentatie maken en voorbereiden 
+
+------------------------------------------------------------------------------------------------------------------------
+
+Klantgesprek 1 notieties
+
+- Custom pakket waar klant info kan invoeren zoals aantal hectare van de tuin of een meer
+- Custom pakket moet de prijs kunnen calculaten van de ingevoerde gegevens
+- Klanten data moet goed secured zijn
+- Database maken met Javascript
